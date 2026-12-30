@@ -1,0 +1,4 @@
+#!/bin/bash
+echo "Shell script is getting executed"
+rm-rf cicd-directory
+mkdir cicd-directory
